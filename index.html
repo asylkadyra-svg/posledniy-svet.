@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEON DRIFT: Overdrive</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+<form id="menu">
+  <h1>NEON DRIFT<small>OVERDRIVE</small></h1>
+  <input id="name" maxlength="14" placeholder="Позывной" autocomplete="off">
+  <div id="colors"></div>
+  <button id="play">В БОЙ</button>
+  <p>WASD — дрифт · Мышь — прицел · ЛКМ — огонь<br>Space/Shift — рывок · 1 2 3 — оружие · M — звук</p>
+</form>
+<div id="hud" hidden>
+  <div id="mode"></div><div id="timer"></div><div id="board"></div>
+  <div id="feed"></div><div id="banner"></div><div id="status"></div>
+</div>
+<script src="js/config.js"></script>
+<script type="module" src="js/game.js"></script>
+</body>
+</html>
